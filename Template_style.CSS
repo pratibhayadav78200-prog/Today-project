@@ -1,0 +1,10 @@
+body{
+    background-color: blueviolet;
+    font-family:Arial;
+    text-align:center;
+    margin: top 150px;
+}
+.Box{
+    background:white;
+    padding: 20px;
+}
