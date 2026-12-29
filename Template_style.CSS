@@ -6,5 +6,20 @@ body{
 }
 .Box{
     background:white;
-    padding: 20px;
+    padding: 50px;
+    width: 400px;
+    margin:auto;
+    border: radius 20px;
+    border-shadow:0px 0px 20px grey;
+}
+h1{
+    color: #2e882e;
+}
+button{
+    background:#2e88;
+    color: white;
+    border:none;
+  padding:1px 25px;
+  border: radius 20px;
+  cursor:pointer;
 }
